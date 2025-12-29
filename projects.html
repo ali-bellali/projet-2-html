@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Projects</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #0f172a;
+            color: #e5e7eb
+        }
+
+        nav {
+            background: #020617;
+            padding: 15px;
+            text-align: center
+        }
+
+        nav a {
+            color: #a78bfa;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold
+        }
+
+        nav a:hover {
+            color: white
+        }
+
+        .container {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: auto
+        }
+
+        h1 {
+            color: #a78bfa;
+            text-align: center
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px
+        }
+
+        .box {
+            background: #020617;
+            padding: 20px;
+            border-radius: 12px
+        }
+
+        .box h3 {
+            color: #c4b5fd
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+    </nav>
+
+    <div class="container">
+        <h1>My Projects</h1>
+        <div class="projects">
+            <div class="box">
+                <h3>HTML Website</h3>
+                <p>Simple multi-page website using HTML and CSS.</p>
+            </div>
+            <div class="box">
+                <h3>Navigation System</h3>
+                <p>Clean navigation linking multiple pages.</p>
+            </div>
+            <div class="box">
+                <h3>Forms Practice</h3>
+                <p>Basic contact form and inputs.</p>
+            </div>
+        </div>
+    </div>
+    <div style="background:#020617; padding:20px; border-radius:12px; max-width:400px; margin:auto; text-align:center;">
+        <h3 style="color:#c4b5fd; margin-bottom:10px;">⭐ Featured Project: Majestra</h3>
+        <p style="color:#e5e7eb; font-size:14px; line-height:1.5;">
+            Check out my personal website project focused on clean design, simplicity, and professional structure.
+        </p>
+        <a href="https://majestra.me" target="_blank"
+            style="display:inline-block; margin-top:15px; padding:10px 20px; background:#38bdf8; color:#020617; font-weight:bold; text-decoration:none; border-radius:8px;">
+            Visit Majestra.me →
+        </a>
+    </div>
+
+</body>
+
+</html>
